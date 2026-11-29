@@ -10,6 +10,9 @@ project:
 website:
   title: "DJB/RGG"
   navbar:
+    title: false
+    logo: assets/logo-shuffle.svg
+    logo-alt: "Home"
     left:
       - href: index.qmd
         text: David John Baker
