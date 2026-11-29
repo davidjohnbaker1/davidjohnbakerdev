@@ -19,7 +19,7 @@ Pages from the `docs/` folder on the default branch.
 | `_quarto.yml` | Site config (navbar, theme, `output-dir: docs`). The `render:` list controls which pages are published; add new pages there, or they won't be built (this also keeps `TODO.md` off the site). |
 | `index.qmd` | Home page: bio, links, career timeline, recent talks |
 | `about.qmd` | Redgranite Group page: services, clients, products |
-| `portfolio.qmd` | Captioned gallery of visualizations |
+| `portfolio.qmd` | Captioned gallery of visualizations. **Currently disabled** (commented out of `render:` and the navbar in `_quarto.yml`); kept for possible future use. |
 | `styles.css` | Custom CSS (currently empty) |
 | `assets/portfolio/` | Source images for the portfolio page |
 | `assets/resume/` | Resume PDF(s) (not currently linked from the site) |

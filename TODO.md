@@ -50,6 +50,9 @@ Survey date: 2026-11-29. Update this file as items are done or new ones arise.
 
 ## Assets
 
+Note: the portfolio page was taken off the site on 2026-11-29 (source kept).
+The portfolio image items below only matter if it is brought back.
+
 - [ ] Resize/compress oversized images (sources and `docs/` copies are duplicated,
       ~7 MB each):
       - `new_business_usa.jpeg`: 3.0 MB, 4500x2700

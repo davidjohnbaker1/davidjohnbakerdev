@@ -4,7 +4,8 @@ project:
   render:
     - index.qmd
     - about.qmd
-    - portfolio.qmd
+    # Portfolio disabled 2026-11-29; uncomment here and in navbar to restore
+    # - portfolio.qmd
 
 website:
   title: "DJB/RGG"
@@ -13,7 +14,7 @@ website:
       - about.qmd
       - href: index.qmd
         text: David John Baker
-      - portfolio.qmd
+      # - portfolio.qmd
 
 format:
   html:
