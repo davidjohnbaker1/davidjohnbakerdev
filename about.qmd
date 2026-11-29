@@ -19,7 +19,6 @@ Beyond our standard data science work, we also offer expert services related to 
 ### Products
 
 - [Bolero: Revenue/Ticket Dashboard for Arts Organizations](https://hellobolero.com)
-- DB990: Searchable Database of 990 Tax Returns (Coming Soon...)
 
 ### Expert Services
 
@@ -36,6 +35,6 @@ Below are a few clients and projects that I've worked on because of this experti
 
 #### Assessing Adult Learners on Technical Topics
 
-- I've assessed over 80 Master's level machine learning capstone projects for [DSW](https://www.dswlearning.co.uk/end-point-assessment/)
-- Developed internal marking criteria in accordance with [UK Government Standard](http://findapprenticeshiptraining.apprenticeships.education.gov.uk/courses/457)
+- I've assessed over 80 Master's level machine learning capstone projects for [DSW](https://www.dswlearning.co.uk/)
+- Developed internal marking criteria in accordance with [UK Government Standard](https://skillsengland.education.gov.uk/apprenticeships/st0759-v1-0)
 

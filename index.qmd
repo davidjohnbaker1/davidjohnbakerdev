@@ -18,7 +18,7 @@ I'm the founder of [Bolero](https://www.hellobolero.com) and sometimes work as a
 **Background**
 
 - 2026-Now: Founder, [Bolero](https://www.hellobolero.com)
-- 2024-Now: Data Scientist, Director of [Redgranite Group](www.redgranite.group)
+- 2024-Now: Data Scientist, Director of [Redgranite Group](about.qmd)
 - 2022-2024: Postdoc at the [Music Cognition Group](https://www.mcg.uva.nl/) at the [University of Amsterdam](https://www.uva.nl/)
 - 2021-2022: Postdoc in the [Department of Psychology](https://www.gold.ac.uk/psychology/) at [Goldsmiths](https://www.gold.ac.uk/)
 - 2021-2026: End Point Assessor for [Research Scientist](https://skillsengland.education.gov.uk/apprenticeships/st0759-v1-0) Apprenticeships

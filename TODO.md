@@ -20,20 +20,21 @@ Survey date: 2026-11-29. Update this file as items are done or new ones arise.
 
 ## Broken links / content bugs
 
-- [ ] `index.qmd:21`: `[Redgranite Group](www.redgranite.group)` lacks
+- [x] `index.qmd:21`: `[Redgranite Group](www.redgranite.group)` lacks
       `https://`, so it renders as a broken relative link. Since the site *is*
-      redgranite.group, consider linking to `about.qmd` instead.
-- [ ] `portfolio.qmd:13`: references `www.bolerodashboard.com`; everywhere else
-      uses `hellobolero.com`. Confirm the current domain and make it a real link.
-- [ ] `about.qmd:40`: apprenticeship standard link uses `http://` and an old
+      redgranite.group, consider linking to `about.qmd` instead. Done: now links to `about.qmd`.
+- [x] `portfolio.qmd:13`: references `www.bolerodashboard.com`; everywhere else
+      uses `hellobolero.com`. Confirm the current domain and make it a real link. Done: now links to hellobolero.com.
+- [x] `about.qmd:40`: apprenticeship standard link uses `http://` and an old
       `findapprenticeshiptraining` URL. Check it still resolves (`index.qmd:24`
-      uses a newer skillsengland URL for the same thing).
-- [ ] Typos in `portfolio.qmd` captions: "worht", "minuetes", "mateirals",
+      uses a newer skillsengland URL for the same thing). Done: switched to the skillsengland URL.
+      The DSW link on line 39 also returned 404, so it now points to the DSW homepage.
+- [x] Typos in `portfolio.qmd` captions: "worht", "minuetes", "mateirals",
       "Custon", "product. offering", "goverment", "o quarter-to-quarter",
       "avalible", "generatd", "pallette", "form tickets" (from tickets).
-- [ ] `index.qmd` "Links" lists Bolero twice in effect (intro + list) and the
-      Redgranite link points to the About page; check the link list is what you want.
-- [ ] `about.qmd`: "DB990 ... (Coming Soon...)": confirm still accurate or update.
+- [x] `index.qmd` "Links" lists Bolero twice in effect (intro + list) and the
+      Redgranite link points to the About page; check the link list is what you want. Owner reviewed it and kept it as is.
+- [x] `about.qmd`: "DB990 ... (Coming Soon...)": confirm still accurate or update. Removed (project shelved).
 
 ## Build / deploy
 
