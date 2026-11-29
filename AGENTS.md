@@ -16,7 +16,7 @@ Pages from the `docs/` folder on the default branch.
 
 | Path | Purpose |
 |------|---------|
-| `_quarto.yml` | Site config (navbar, theme, `output-dir: docs`) |
+| `_quarto.yml` | Site config (navbar, theme, `output-dir: docs`). The `render:` list controls which pages are published; add new pages there, or they won't be built (this also keeps `TODO.md` off the site). |
 | `index.qmd` | Home page: bio, links, career timeline, recent talks |
 | `about.qmd` | Redgranite Group page: services, clients, products |
 | `portfolio.qmd` | Captioned gallery of visualizations |

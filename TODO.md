@@ -38,9 +38,11 @@ Survey date: 2026-11-29. Update this file as items are done or new ones arise.
 
 ## Build / deploy
 
-- [ ] Re-render with the current Quarto. `docs/` was built with Quarto 1.4.554;
+- [x] Re-render with the current Quarto. `docs/` was built with Quarto 1.4.554;
       local install is 1.10.18. Expect a large `site_libs/` diff on first
       re-render; review the result in `quarto preview` before pushing.
+      Done 2026-11-29. Added a `render:` list to `_quarto.yml` because Quarto
+      was also publishing `TODO.md` as a page.
 - [ ] Consider moving to a GitHub Actions publish (`quarto publish gh-pages` or
       the `quarto-dev/quarto-actions` workflow) so `docs/` no longer needs to be
       committed by hand. Optional; the current manual flow works.
