@@ -2,39 +2,31 @@
 title: "Redgranite Group"
 ---
 
-Redgranite Group creates data products, insights, and solutions for small-to-medium sized organizations.
- 
-Beyond our standard data science work, we also offer expert services related to music cognition, audio branding, and assessing and teaching adult learners on technical topics.
+Redgranite Group builds data products and analyses for small-to-medium sized organizations.
+We also offer expert services in music cognition, audio branding, and assessing adult learners on technical topics.
 
-### Projects and Clients
+**Bolero**
 
-- Dashboard for a client doing high six figure MRR
-  + Developed bespoke expansion and churn metrics
-  + Allowed client to identify at-risk customers
-  + Created R package and Quarto reporting
-- Report of revenue flow on sales team for rapidly growing tech company
-  + Analyzed financial performance of team relative to spending
-  + One time analysis to assist stakeholders
+- Founded [Bolero](https://hellobolero.com), software that helps performing arts organizations analyze their ticket data and revenue
+- Serving clients on both Spektrix and Tessitura ticketing platforms
+- Acquired $43,000 grant through Maine Institute of Technology to expedite Bolero development and sales growth
 
-### Products
+**Data Science**
 
-- [Bolero: Revenue/Ticket Dashboard for Arts Organizations](https://hellobolero.com)
+- Automated churn and retention reporting for a fractional CFO service, reducing 2 hour analysis to 10 seconds and safeguarding $800,000 MRR calculations
+- Analyzed revenue flow of sales team relative to spending for a rapidly growing tech company
+- Curated, sold dataset of non-profit IRS 990 tax returns to several organizations, including a marketing agency
+- Developed search features to help query [PianoMusicDatabase.com](https://pianomusicdatabase.com)
+- Reverse engineered logistics Excel workflow into automatically generated Quarto report
 
-### Expert Services
-
-Beyond my work in data science, I am an expert in music perception and cognition ([former life as academic](https://scholar.google.com/citations?user=tigU2AkAAAAJ&hl=en)).
-I have also worked extensively both delivering technical training and assessing adult learners in data science.
-Below are a few clients and projects that I've worked on because of this expertise.
-
-#### Audio Branding
+**Audio Branding**
 
 - Designed scientific studies with [MassiveMusic](https://massivemusic.com/) for [GSK](https://www.gsk.com/en-gb/)
-- Expert for internal [Panasonic](https://www.panasonic.eu/rituals/) project
-- Scientist on [Music for Brainwaves](https://www.erasedtapes.com/release/eratp120-various-artists-music-for-brainwaves) project
-- Assisted with development of [Soundout’s](https://www.soundout.com/) original Brand Match tool
+- Modeled memory effects of audio logos with [Soundout](https://www.soundout.com/); won 2024 Douglas C. West Advertising Creative Article Award
+- Assisted with development of Soundout's original Brand Match tool
+- Advised internal [Panasonic](https://www.panasonic.eu/rituals/) project as music cognition expert
+- Served as scientist on [Music for Brainwaves](https://www.erasedtapes.com/release/eratp120-various-artists-music-for-brainwaves)
 
-#### Assessing Adult Learners on Technical Topics
+**Assessing Adult Learners**
 
-- I've assessed over 80 Master's level machine learning capstone projects for [DSW](https://www.dswlearning.co.uk/)
-- Developed internal marking criteria in accordance with [UK Government Standard](https://skillsengland.education.gov.uk/apprenticeships/st0759-v1-0)
-
+- Evaluated over 120 Master's level machine learning assessments for [DSW](https://www.dswlearning.co.uk/) in accordance with [UK Government Standard](https://skillsengland.education.gov.uk/apprenticeships/st0759-v1-0)
