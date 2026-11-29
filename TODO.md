@@ -76,4 +76,4 @@ The portfolio image items below only matter if it is brought back.
       Redgranite-branded and align navbar labels accordingly.
 - [ ] Add `site-url`, `description`, and `open-graph`/`twitter-card` metadata in
       `_quarto.yml` for nicer link previews.
-- [ ] Add a favicon.
+- [x] Add a favicon. Done: shuffle icon (SVG) used for both navbar logo and favicon.

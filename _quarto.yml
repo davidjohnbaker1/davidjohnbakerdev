@@ -9,6 +9,7 @@ project:
 
 website:
   title: "DJB"
+  favicon: assets/logo-shuffle.svg
   navbar:
     title: false
     logo: assets/logo-shuffle.svg
@@ -22,6 +23,7 @@ website:
 format:
   html:
     theme: cosmo
+    pagetitle: "DJB"
     css: styles.css
     toc: true
     fontsize: "10"
