@@ -8,7 +8,7 @@ project:
     # - portfolio.qmd
 
 website:
-  title: "DJB/RGG"
+  title: "DJB"
   navbar:
     title: false
     logo: assets/logo-shuffle.svg
