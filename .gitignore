@@ -1,2 +1,11 @@
+# Quarto build state
 /.quarto/
-.Rproj.user
+/_site/
+
+# RStudio / R
+.Rproj.user/
+.Rhistory
+.RData
+
+# OS
+.DS_Store
