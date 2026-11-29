@@ -11,9 +11,9 @@ website:
   title: "DJB/RGG"
   navbar:
     left:
-      - about.qmd
       - href: index.qmd
         text: David John Baker
+      - about.qmd
       # - portfolio.qmd
 
 format:
