@@ -1,1 +1,9 @@
 /* css styles */
+
+/* Side margins on laptop/desktop widths only; phones and tablets stay full width */
+@media (min-width: 992px) {
+  body {
+    margin-left: 100px;
+    margin-right: 100px;
+  }
+}

@@ -2,20 +2,31 @@
 title: "Hello!"
 ---
 
-I'm a small business owner, musician, and scientist with a PhD in the humanities.
+I'm a small business owner, musician, and scientist with a PhD in the humanities.\
 I'm the founder of [Bolero](https://www.hellobolero.com) and sometimes work as a consultant data scientist. 
 
-**Links**
+:::: {.columns}
 
-- [Bolero](https://hellobolero.com) 
-- [LinkedIn](https://www.linkedin.com/in/david-john-baker-phd/)
+::: {.column width="50%"}
+**Professional**
+
+- [Bolero](https://hellobolero.com)
 - [Redgranite Group](about.qmd)
+- [LinkedIn](https://www.linkedin.com/in/david-john-baker-phd/)
 - [Github](https://github.com/davidjohnbaker1)
+- [MaineR User Group](https://mainerusergroup.github.io/)
+:::
+
+::: {.column width="50%"}
+**Personal**
+
 - [Scholar](https://scholar.google.com/citations?user=tigU2AkAAAAJ&hl=en)
 - [Blog](https://davidjohnbaker.rbind.io/)
-- [Bluesky](https://bsky.app/profile/davidjohnbaker.bsky.social) 
+- [Bluesky](https://bsky.app/profile/davidjohnbaker.bsky.social)
 - [Tourmaline Tambourine Brass Band](https://www.instagram.com/tourmalinetambourinebrassband/)
-- [MaineR User Group](https://mainerusergroup.github.io/)
+:::
+
+::::
 
 **Background**
 
