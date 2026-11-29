@@ -66,7 +66,8 @@ The portfolio image items below only matter if it is brought back.
 
 ## Config / styling (low priority)
 
-- [ ] `_quarto.yml`: `fontsize: "10"` and `margin-left/right: "200"` have no
+- [ ] `_quarto.yml`: `fontsize: "10"` has no units (margins removed 2026-11-29 to fix mobile layout);
+      was: `fontsize: "10"` and `margin-left/right: "200"` have no
       units; verify they do what you expect (likely want e.g. `1rem` / `200px`)
       or remove them.
 - [ ] `styles.css` is empty; delete the `css:` entry or start using it.
